@@ -116,7 +116,8 @@
 </footer>
 <script>
 (function () {
-  var COLORS = ["#FFD400", "#FFFFFF", "#A9C8F2", "#FFE680", "#3FCB7A"];
+  var COLORS = ["#FFD400", "#2BD46B", "#A9C8F2", "#FFE680", "#3FCB7A"];
+  var STARC = ["#FFD400", "#FFFFFF", "#A9C8F2"];
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function Show(cv) {
     this.cv = cv; this.ctx = cv.getContext("2d");
@@ -125,7 +126,7 @@
     this.stars = [];
     var n = this.big ? 34 : 12;
     for (var i = 0; i < n; i++) this.stars.push({ x: Math.random() * this.wpt, y: 4 + Math.random() * (this.hpt - 8),
-      r: 0.8 + Math.random() * (this.big ? 1.6 : 1.0), c: COLORS[i % 3], f: 0.6 + Math.random() * 2.2, p: Math.random() * 6.3 });
+      r: 0.8 + Math.random() * (this.big ? 1.6 : 1.0), c: STARC[i % 3], f: 0.6 + Math.random() * 2.2, p: Math.random() * 6.3 });
     this.resize();
   }
   Show.prototype.resize = function () {
